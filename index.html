@@ -90,84 +90,86 @@
       </div>
     </el-disclosure>
   </nav>
-  <!---------------------------- 
+  <main>
+    <!---------------------------- 
   -         Intro              -
   ----------------------------->
-  <section class="section section--hero" id="home">
-    <div class="section-container">
-      <div class="section-content">
-        <p>Hi, welcome to my website. I’m</p>
-        <h1>Samantha Roldan</h1>
-        <p>Explore my projects and get to know more about me!</p>
-        <div class="flex gap-x-4">
-          <a class="btn" href="/pages/projects.html">View Projects <span aria-hidden="true">→</span></a>
-          <a class="btn" href="/pages/contact.html">Contact Me <span aria-hidden="true">→</span></a>
+    <section class="section section--hero" id="home">
+      <div class="section-container">
+        <div class="section-content">
+          <p>Hi, welcome to my website. I’m</p>
+          <h1>Samantha Roldan</h1>
+          <p>Explore my projects and get to know more about me!</p>
+          <div class="flex gap-x-4">
+            <a class="btn" href="/pages/projects.html">View Projects <span aria-hidden="true">→</span></a>
+            <a class="btn" href="/pages/contact.html">Contact Me <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!---------------------------- 
+    <!---------------------------- 
   -       Project Showcase     -
   ----------------------------->
-  <section class="section section--featured reveal" id="featured">
-    <div class="section-container">
-      <div class="projects-content">
-        <h1 class="projects-title">Featured Projects</h1>
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="project-card">
-            <h2 class="project-title">Weather Alert System</h2>
-            <img class="project-media" src="/assets/images/weatherAppProject.png" alt="Weather Alert System Preview" />
-            <p class="project-desc">
-              A real-time weather alert system that helps users stay informed
-              about severe weather conditions across the United States.
+    <section class="section section--featured reveal" id="featured">
+      <div class="section-container">
+        <div class="projects-content">
+          <h1 class="projects-title">Featured Projects</h1>
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card">
+              <h2 class="project-title">Weather Alert System</h2>
+              <img class="project-media" src="/assets/images/weatherAppProject.png"
+                alt="Weather Alert System Preview" />
+              <p class="project-desc">
+                A real-time weather alert system that helps users stay informed
+                about severe weather conditions across the United States.
+              </p>
+              <div class="project-links">
+                <a class="btn" href="https://nws-sable.vercel.app/" target="_blank">Visit</a>
+                <a class="btn" href="https://github.com/sammroll/Weather-Alert-System" target="_blank">GitHub</a>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+              <h2 class="project-title">Victor's Vision Website Redesign</h2>
+              <img class="project-media" src="/assets/images/victorsVision.png" alt="Victor's Vision Website" />
+              <p class="project-desc">Redesigned the website for Victor's Vision, a nonprofit supporting
+                            underserved youth in northern Peru.</p>
+              <div class="project-links">
+                <a class="btn" href="https://victorsvision.odoo.com/" target="_blank">Visit</a>
+              </div>
+            </article>
+          </div>
+          <a class="btn" href="/pages/projects.html">View All Projects<span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-black/10 bg-[#EFE3DD]">
+      <div class="mx-auto max-w-7xl px-6 py-10">
+        <div class="flex flex-col items-center gap-6 sm:flex-row sm:justify-between">
+          <div class="text-center sm:text-left">
+            <p class="text-lg font-semibold">Samantha Roldan</p>
+            <p class="text-sm text-black/60">
+              Front-End Developer · Computer Science
             </p>
-            <div class="project-links">
-              <a class="btn" href="https://nws-sable.vercel.app/" target="_blank">Visit</a>
-              <a class="btn" href="https://github.com/sammroll/Weather-Alert-System" target="_blank">GitHub</a>
-            </div>
-          </article>
+          </div>
 
-          <!-- Project 2 -->
-          <article class="project-card">
-            <h2 class="project-title">Personal Website</h2>
-            <img class="project-media" src="/assets/images/personalWebsiteProject.png" alt="Personal Website" />
-            <p class="project-desc">Creative personal website built to practice custom UI design and
-                            advanced CSS styling</p>
-            <div class="project-links">
-              <a class="btn" href="https://sammroll.github.io/PersonalWebsite/" target="_blank">Live</a>
-              <a class="btn" href="https://github.com/sammroll/PersonalWebsite/tree/main" target="_blank">GitHub</a>
-            </div>
-          </article>
-        </div>
-        <a class="btn" href="/pages/projects.html">View All Projects<span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="border-t border-black/10 bg-[#EFE3DD]">
-    <div class="mx-auto max-w-7xl px-6 py-10">
-      <div class="flex flex-col items-center gap-6 sm:flex-row sm:justify-between">
-        <div class="text-center sm:text-left">
-          <p class="text-lg font-semibold">Samantha Roldan</p>
-          <p class="text-sm text-black/60">
-            Front-End Developer · Computer Science
-          </p>
+          <div class="flex gap-6 text-sm font-medium">
+            <a href="/pages/aboutMe.html" class="hover:underline">About</a>
+            <a href="/pages/experience.html" class="hover:underline">Experience</a>
+            <a href="/pages/projects.html" class="hover:underline">Projects</a>
+            <a href="/pages/contact.html" class="hover:underline">Contact</a>
+          </div>
         </div>
 
-        <div class="flex gap-6 text-sm font-medium">
-          <a href="/pages/aboutMe.html" class="hover:underline">About</a>
-          <a href="/pages/experience.html" class="hover:underline">Experience</a>
-          <a href="/pages/projects.html" class="hover:underline">Projects</a>
-          <a href="/pages/contact.html" class="hover:underline">Contact</a>
+        <div class="mt-8 text-center text-xs text-black/50">
+          © <span id="year"></span> Samantha Roldan. All rights reserved.
         </div>
       </div>
-
-      <div class="mt-8 text-center text-xs text-black/50">
-        © <span id="year"></span> Samantha Roldan. All rights reserved.
-      </div>
-    </div>
+  </main>
   </footer>
 </body>
 

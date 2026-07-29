@@ -98,29 +98,45 @@
     <!---------------------------- 
   -         Contact Me           -
   ----------------------------->
-    <section class="contact reveal" id="contact">
-        <div class="contact-container">
-            <div class="contact-content">
-                <h1 class="contact-title">Contact Me</h1>
+    <main>
+        <section class="contact reveal" id="contact">
+            <div class="contact-container">
+                <div class="contact-content">
+                    <h1 class="contact-title">Contact Me</h1>
 
-                <p class="contact-text">
-                    More than happy to connect through any of these platforms! I am just
-                    one click away from possible communication.
-                </p>
+                    <p class="contact-text">
+                        More than happy to connect through any of these platforms! I am just
+                        one click away from possible communication.
+                    </p>
 
-                <div class="contact-grid">
-                    <a class="contact-btn btn-linkedin" href="https://www.linkedin.com/in/samantha-roldan-b49a41230"
-                        target="_blank" rel="noopener">LinkedIn</a>
-                    <a class="contact-btn btn-github" href="https://github.com/sammroll" target="_blank"
-                        rel="noopener">GitHub</a>
-                    <a class="contact-btn btn-email" href="mailto:samantharol303@gmail.com">Email</a>
-                    <a class="contact-btn btn-resume" href="/assets/ResumeSamanthaRoldan.pdf" target="_blank"
-                        rel="noopener">Resume</a>
-                    <span class="contact-divider" aria-hidden="true"></span>
+                    <div class="contact-flex-btns">
+                        <a class="contact-btn btn-linkedin" href="https://www.linkedin.com/in/samantha-roldan-b49a41230"
+                            target="_blank" rel="noopener">LinkedIn</a>
+                        <a class="contact-btn btn-github" href="https://github.com/sammroll" target="_blank"
+                            rel="noopener">GitHub</a>
+                        <a class="contact-btn btn-resume" href="/assets/images/ResumeSamantha.pdf" target="_blank"
+                            rel="noopener">Resume</a>
+                    </div>
                 </div>
+
+                <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field"
+                    class="contact-form">
+                    <input type="hidden" name="form-name" value="contact" />
+
+                    <p hidden>
+                        <label>Don't fill this out: <input name="bot-field" /></label>
+                    </p>
+
+                    <input type="text" name="name" placeholder="Name/Company" required />
+                    <input type="email" name="email" placeholder="Email" required />
+                    <textarea name="message" placeholder="Message" rows="4" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer class="border-t border-black/10 bg-[#EFE3DD]">
         <div class="mx-auto max-w-7xl px-6 py-10">
